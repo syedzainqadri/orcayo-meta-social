@@ -1,0 +1,41 @@
+{
+  "name": "@orcayo/meta-social",
+  "version": "1.0.0",
+  "description": "Standalone Meta (Facebook & Instagram) OAuth, Token Management, and Publishing SDK + Local MCP Server",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "orcayo-meta": "dist/cli.js",
+    "orcayo-meta-mcp": "dist/mcp-server.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "auth": "node dist/cli.js auth",
+    "mcp": "node dist/mcp-server.js",
+    "test": "node --test dist/**/*.test.js"
+  },
+  "keywords": [
+    "meta",
+    "facebook",
+    "instagram",
+    "graph-api",
+    "mcp",
+    "social-posting"
+  ],
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.0",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
