@@ -7,3 +7,4 @@ dist/
 .meta-tokens.enc.json
 .DS_Store
 *.log
+assets/
